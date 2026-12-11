@@ -17,6 +17,7 @@ company in your list, ask them if the have referral system and can forward your 
 * Apply directly from the company career page. Just google, and find out the job/career page of company.
 Submit your application.
 
+* https://careerboom.ai[CareerBoom]. AI career agent that searches jobs, tailors ATS resumes and cover letters, and applies with your approval.
 * https://stackoverflow.com/jobs?v=true&t=true&sort=p[Stack Overflow Jobs]. Stack Overflow have a wide range of international
 jobs listings. It also allows you to filter by tech, location you are interested in. Visa Sponsor or Support relocation
 is also an important filter to have in mind while relocating from Bangladesh. By using those it is really easy to find out
